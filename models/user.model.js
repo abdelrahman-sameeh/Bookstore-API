@@ -8,7 +8,10 @@ const userSchema = new mongoose.Schema(
       type: String,
       unique: [true, "email must be unique"],
     },
-    picture: String,
+    picture: {
+      type: String,
+      default: null
+    },
     password: String,
     resetCode: String,
     resetCodeExpire: Date,
@@ -40,7 +43,7 @@ const userSchema = new mongoose.Schema(
 
 userSchema.post(/^find/, function (docs) {
   if (process.env.MODE === "dev") {
-    if (docs.picture) {
+    if (docs?.picture) {
       docs.picture = `${getBaseUrl()}/${docs.picture}`;
     }
   }
