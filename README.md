@@ -1,3 +1,12 @@
+# Bookstore Marketplace
+
+## CV Highlights
+
+- Built an end-to-end, multi-vendor bookstore marketplace supporting physical and digital books, carts, coupons, checkout, order tracking, and role-specific dashboards for customers, sellers, administrators, and delivery agents.
+- Integrated Stripe Connect for seller onboarding, secure online checkout, webhook-driven order creation, platform-fee calculation, and automated payouts, while also supporting cash-on-delivery workflows.
+- Developed real-time, role-aware customer support and marketplace messaging with Socket.IO, including persistent conversations, automatic support-agent assignment, archiving, and block/unblock controls.
+- Implemented secure, scalable platform foundations with JWT authentication and role-based authorization, protected PDF streaming for purchased e-books, validated REST APIs, Cloudinary uploads, pagination, and Swagger documentation.
+
 # Payment Process
 
 This document describes the payment process in the application, including the types of payments supported, the flow of transactions, and key considerations for managing payments securely and efficiently.
